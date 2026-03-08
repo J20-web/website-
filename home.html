@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="game2/style.css">
+    <title>GAME ZONE</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+     <section class="header">
+<nav>
+    <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>"
+        <ul>
+          <li> <a href="home.html">HOME</a></li>
+            <li><a href="about.html">ABOUT US</a></li>
+             <li><a href="contact.html">CONTACT</a></li>
+             </ul>
+           </div> 
+<i class="fa fa-bars" onclick="showMenu()"></i>
+</nav>
+<div class="text-box">
+    <h1>WELCOME TO FUN WORLD GAME ZONE</h1>
+    <p>Your Neighborhood. Your Game. Your Zone. </p>
+    <a href="" class="hero-btn">VISIT US TO KNOW MORE</a>
+</section>
+<!--------JavaScript for Toggle Menu----->
+<script>
+    var navLinks= document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+</script>
+    </body>
+</html>
